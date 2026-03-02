@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зоряне сяйво | Котедж Закарпаття | Бронювання</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- НАВІГАЦІЯ -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Зоряне сяйво</div>
+            <div class="rating-badge">
+                <a href="https://maps.app.goo.gl/wCBXsKxoL6F87MJ46" target="_blank" class="rating-link">
+                    ⭐ 4.8
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Головна</a></li>
+                <li><a href="#about" class="nav-link">Про котедж</a></li>
+                <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                <li><a href="#pricing" class="nav-link">Ціни</a></li>
+                <li><a href="#booking" class="nav-link">Бронювання</a></li>
+                <li><a href="#contacts" class="nav-link">Контакти</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ГЕРОЇЧНА СЕКЦІЯ -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in">Ласкаво просимо до Зоряного сяйва</h1>
+            <p class="fade-in delay-1">Затишний котедж у серці Закарпаття</p>
+            <button class="btn-primary fade-in delay-2" onclick="document.getElementById('booking').scrollIntoView({behavior: 'smooth'})">
+                Забронювати зараз
+            </button>
+        </div>
+    </section>
+
+    <!-- ПРО КОТЕДЖ -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Про наш котедж</h2>
+            <div class="about-content">
+                <div class="about-text slide-up">
+                    <h3>Зоряне сяйво</h3>
+                    <p>Будинок розташований у мальовничій лісовій місцевості поруч із відомим санаторієм «Синяк», у спокійному та екологічно чистому районі Закарпаття. Це ідеальне місце для тих, хто поєднує відпочинок на природі з оздоровленням та бажає насолодитися тишею далеко від міського шуму.</p>
+                    
+                    <p>Будинок просторий, затишний і повністю обладнаний для комфортного проживання у будь-яку пору року. Інтер'єр виконаний у теплих тонах, а всі приміщення продумані так, щоб гості почувалися максимально зручно як під час короткого відпочинку, так і при тривалому проживанні.</p>
+                    
+                    <p>У вітальні встановлений камін, який створює особливу атмосферу тепла та домашнього затишку. Кухня повністю обладнана побутовою технікою та посудом для самостійного приготування їжі. Спальні кімнати комфортні та забезпечують повноцінний відпочинок і спокійний сон. У будинку є санвузол з постійною подачею гарячої та холодної води, а також опалення для комфортного проживання взимку.</p>
+                    
+                    <p>На території облаштована барбекю-зона з грилем, де гості можуть приготувати страви на відкритому вогні та провести час на свіжому повітрі серед лісу.</p>
+
+                    <h3 style="margin-top: 2rem;">Про санаторій «Синяк» та місцевість</h3>
+                    <p>Синяк — відомий курортний населений пункт, який славиться цілющими мінеральними водами, чистим гірським повітрям та мальовничими лісами. Санаторій «Синяк» спеціалізується на оздоровленні та відновленні організму, а також приваблює гостей своєю спокійною атмосферою та природною красою.</p>
+                    
+                    <p>Завдяки близькому розташуванню до санаторію, гості можуть поєднати проживання у затишному будинку з прогулянками, відпочинком на природі та оздоровчими процедурами.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card slide-up delay-1">
+                        <div class="feature-icon">🛏️</div>
+                        <h3>10 спальних місць</h3>
+                        <p>Комфортні та просторі спальні</p>
+                    </div>
+                    <div class="feature-card slide-up delay-2">
+                        <div class="feature-icon">🍽️</div>
+                        <h3>Сучасна кухня</h3>
+                        <p>Повністю облад  ана технікою та посудом</p>
+                    </div>
+                    <div class="feature-card slide-up delay-3">
+                        <div class="feature-icon">🔥</div>
+                        <h3>Камін</h3>
+                        <p>Затишний камін для теплих вечорів</p>
+                    </div>
+                    <div class="feature-card slide-up delay-4">
+                        <div class="feature-icon">🚿</div>
+                        <h3>2 Ванні кімнати</h3>
+                        <p>З гарячою водою та всіма зручностями</p>
+                    </div>
+                    <div class="feature-card slide-up delay-5">
+                        <div class="feature-icon">🚽</div>
+                        <h3>2 Туалети</h3>
+                        <p>Сучасні та чисті</p>
+                    </div>
+                    <div class="feature-card slide-up delay-6">
+                        <div class="feature-icon">🧺</div>
+                        <h3>Пральня</h3>
+                        <p>З автоматичною пральною машиною</p>
+                    </div>
+                    <div class="feature-card slide-up delay-7">
+                        <div class="feature-icon">📺</div>
+                        <h3>ТВ у кожній кімнаті</h3>
+                        <p>Розваги для всієї сім'ї</p>
+                    </div>
+                    <div class="feature-card slide-up delay-8">
+                        <div class="feature-icon">💡</div>
+                        <h3>Завжди світло</h3>
+                        <p>Постійна подача світла, немає відключень</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Галерея</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item zoom featured-gallery">
+                    <img src="https://use.ai/_next/image?url=https%3A%2F%2Ffiles.use.ai%2Ffiles%2Fchat%2Ffiles%2Fd0178489-26de-4da3-9c34-09adc71981e6-____________viber_2026-01-11_10-46-47-118.jpg&w=1024&q=75" alt="Котедж Зоряне сяйво">
+                    <p>Котедж</p>
+                </div>
+                <div class="gallery-item zoom">
+                    <img src="https://use.ai/_next/image?url=https%3A%2F%2Ffiles.use.ai%2Ffiles%2Fchat%2Ffiles%2Fbddb9b97-53b2-46a3-b0b2-775392c4a844-WhatsApp_Image_2026-03-02_at_19.21.23__15_.jpeg&w=1024&q=75" alt="Спальня 1">
+                    <p>Спальня</p>
+                </div>
+                <div class="gallery-item zoom">
+                    <img src="https://use.ai/_next/image?url=https%3A%2F%2Ffiles.use.ai%2Ffiles%2Fchat%2Ffiles%2Fbb212da1-8674-4197-910b-598d21844c21-WhatsApp_Image_2026-03-02_at_19.21.23__7_.jpeg&w=1024&q=75" alt="Спальня 2">
+                    <p>Спальня</p>
+                </div>
+                <div class="gallery-item zoom">
+                    <img src="https://files.use.ai/files/chat/files/d118a337-606c-4812-afc5-8169503b864d-WhatsApp_Image_2026-03-02_at_19.21.23__8_.jpeg" alt="Спальня 3">
+                    <p>Спальня</p>
+                </div>
+                <div class="gallery-item zoom">
+                    <img src="https://use.ai/_next/image?url=https%3A%2F%2Ffiles.use.ai%2Ffiles%2Fchat%2Ffiles%2F23fd60df-b89f-4ea0-98b7-ae327914933f-WhatsApp_Image_2026-03-02_at_19.21.23__1_.jpeg&w=1024&q=75" alt="Спальня 4">
+                    <p>Спальня</p>
+                </div>
+                <div class="gallery-item zoom">
+                    <img src="https://use.ai/_next/image?url=https%3A%2F%2Ffiles.use.ai%2Ffiles%2Fchat%2Ffiles%2F494e7382-1339-4c9a-b47a-b01455c20b84-____________viber_2026-01-11_10-47-15-950.jpg&w=1024&q=75" alt="Кухня">
+                    <p>Кухня</p>
+                </div>
+                <div class="gallery-item zoom">
+                    <img src="https://use.ai/_next/image?url=https%3A%2F%2Ffiles.use.ai%2Ffiles%2Fchat%2Ffiles%2F09c07f24-e5dd-4928-8018-9b12099e67ae-____________viber_2026-01-11_10-47-16-572.jpg&w=1024&q=75" alt="Вітальня 1">
+                    <p>Вітальня</p>
+                </div>
+                <div class="gallery-item zoom">
+                    <img src="https://use.ai/_next/image?url=https%3A%2F%2Ffiles.use.ai%2Ffiles%2Fchat%2Ffiles%2F77ea0d90-5aed-4104-9af5-daa741770c01-____________viber_2026-01-11_10-47-16-511.jpg&w=1024&q=75" alt="Вітальня 2">
+                    <p>Вітальня</p>
+                </div>
+                <div class="gallery-item zoom">
+                    <img src="https://use.ai/_next/image?url=https%3A%2F%2Ffiles.use.ai%2Ffiles%2Fchat%2Ffiles%2F10e863e4-e73b-43f8-84ad-c9fd4cb605f5-____________viber_2026-01-11_10-46-49-295.jpg&w=1024&q=75" alt="Ванна кімната">
+                    <p>Ванна кімната</p>
+                </div>
+                <div class="gallery-item zoom">
+                    <img src="https://use.ai/_next/image?url=https%3A%2F%2Ffiles.use.ai%2Ffiles%2Fchat%2Ffiles%2F768a2918-ff97-44f3-83fb-5307cbdeaae7-____________viber_2026-01-11_10-46-49-696.jpg&w=1024&q=75" alt="Пральня">
+                    <p>Пральня</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЦІНИ -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Наші ціни</h2>
+            <p class="pricing-subtitle">Виберіть найбільш вигідний варіант для вас</p>
+            
+            <div class="pricing-grid">
+                <!-- КОРОТКО (1-5 днів) -->
+                <div class="pricing-card slide-up">
+                    <div class="pricing-header">
+                        <h3>🌙 Короткостроковий відпочинок</h3>
+                        <p class="pricing-period">1-5 днів</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price-display">
+                            <span class="price-amount">5 500</span>
+                            <span class="price-currency">₴ за ніч</span>
+                        </div>
+                        <p class="pricing-example">Приклад: 3 ночі = 16 500 ₴</p>
+                        <ul class="pricing-features">
+                            <li>✓ Ідеально для вихідних</li>
+                            <li>✓ Швидке бронювання</li>
+                            <li>✓ Гнучкі дати</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- СЕРЕДНЬОСТРОКОВО (5-15 днів) -->
+                <div class="pricing-card slide-up delay-2">
+                    <div class="pricing-header">
+                        <h3>⭐ Тривалий відпочинок</h3>
+                        <p class="pricing-period">5-15 днів</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price-display">
+                            <span class="price-amount">4 500</span>
+                            <span class="price-currency">₴ за ніч</span>
+                        </div>
+                        <p class="pricing-example">Приклад: 10 ночей = 45 000 ₴</p>
+                        <ul class="pricing-features">
+                            <li>✓ Економія 18% від короткострокових</li>
+                            <li>✓ Більше часу на відпочинок</li>
+                            <li>✓ Комфортне проживання</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- ДОВГОСТРОКОВА (1-3 місяця) - РЕКОМЕНДОВАНО -->
+                <div class="pricing-card featured slide-up delay-4">
+                    <div class="pricing-badge">⭐ НАЙВИГІДНІШЕ ⭐</div>
+                    <div class="pricing-header">
+                        <h3>🏠 Оренда на місяць</h3>
+                        <p class="pricing-period">1-3 місяця</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price-display featured-price">
+                            <span class="price-amount">45 000</span>
+                            <span class="price-currency">₴ за місяць</span>
+                        </div>
+                        <p class="pricing-example">Приклад: 2 місяця = 90 000 ₴</p>
+                        <ul class="pricing-features">
+                            <li>✓ Економія 59% від короткострокових</li>
+                            <li>✓ Повне вправління котеджем</li>
+                            <li>✓ Ідеально для довгого проживання</li>
+                            <li>✓ Можливість зниження ціни</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pricing-note">
+                <p>💡 <strong>Рекомендація:</strong> Орендуйте на місяць і заощадьте значну суму! Оренда на місяць є найбільш вигідним варіантом для тривалого проживання.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- БРОНЮВАННЯ -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2 class="section-title">Забронювати котедж</h2>
+            
+            <div class="booking-wrapper">
+                <!-- ФОРМА БРОНЮВАННЯ -->
+                <form class="booking-form" id="bookingForm">
+                    <h3>Ваші дані</h3>
+                    
+                    <div class="form-group">
+                        <label for="guestName">Ваше ім'я:</label>
+                        <input type="text" id="guestName" placeholder="Вкажіть ваше повне ім'я" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guestEmail">Електронна пошта:</label>
+                        <input type="email" id="guestEmail" placeholder="ваш@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guestPhone">Номер телефону:</label>
+                        <input type="tel" id="guestPhone" placeholder="+38 (0) 95 123-45-67" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="checkIn">Дата заїзду:</label>
+                        <input type="date" id="checkIn" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="checkOut">Дата виїзду:</label>
+                        <input type="date" id="checkOut" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Кількість гостей:</label>
+                        <input type="number" id="guests" min="1" max="11" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Примітки (необов'язково):</label>
+                        <textarea id="notes" placeholder="Якісь особливі побажання?"></textarea>
+                    </div>
+                </form>
+
+                <!-- ІНФОРМАЦІЯ ДЛЯ БРОНЮВАННЯ -->
+                <div class="booking-info">
+                    <h3>📋 Інформація про бронювання</h3>
+                    
+                    <div class="info-card">
+                        <h4>📅 Чому вибрати Зоряне сяйво?</h4>
+                        <ul>
+                            <li>✓ Затишний сімейний котедж</li>
+                            <li>✓ Вся техніка та зручності</li>
+                            <li>✓ Прекрасна природа та спокій</li>
+                            <li>✓ Близько до санаторію «Синяк»</li>
+                            <li>✓ Гарячі ціни на тривалу оренду</li>
+                            <li>✓ Завжди світло, немає відключень</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>💳 Як забронювати?</h4>
+                        <p>1. Заповніть форму зліва</p>
+                        <p>2. Натисніть кнопку "Звернутись до власника"</p>
+                        <p>3. Власник зв'яжеться з вами для уточнення деталей</p>
+                        <p>4. Узгодіть ціну та умови оренди</p>
+                        <p>5. Здійсніть внесок або повну оплату</p>
+                    </div>
+
+                    <button class="btn-payment" id="contactBtn" onclick="contactOwner()">
+                        📞 Звернутись до власника
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТИ -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакти та розташування</h2>
+            
+            <div class="contacts-grid">
+                <div class="contact-card slide-up">
+                    <h3>📞 Телефон</h3>
+                    <p><a href="tel:+380958238510">+38 (095) 823-85-10</a></p>
+                    <p class="small-text">Мартин Ілля Анатолійович</p>
+                </div>
+
+                <div class="contact-card slide-up delay-1">
+                    <h3>📧 Email</h3>
+                    <p><a href="mailto:illyamartyn099@gmail.com">illyamartyn099@gmail.com</a></p>
+                    <p class="small-text">Звертайтесь з питаннями</p>
+                </div>
+
+                <div class="contact-card slide-up delay-2">
+                    <h3>📍 Розташування</h3>
+                    <p>Закарпаття, с. Синяк</p>
+                    <p class="small-text">Поруч із санаторієм «Синяк»</p>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <h3>Де нас знайти на карті:</h3>
+                <p><a href="https://maps.app.goo.gl/wCBXsKxoL6F87MJ46" target="_blank" class="map-link">
+                    🗺️ Відкрити на Google Maps
+                </a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <p>&copy; 2026 Зоряне сяйво. © Мартин Ілля Анатолійович. Всі права захищені.</p>
+    </footer>
+
+    <!-- МОДАЛЬНЕ ВІКНО -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Ваше бронювання</h2>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-buttons">
+                <button class="btn-modal-primary" onclick="callOwner()">
+                    ☎️ Позвонити
+                </button>
+                <button class="btn-modal-primary" onclick="sendEmail()">
+                    📧 Написати Email
+                </button>
+                <button class="btn-modal-secondary" onclick="closeModal()">
+                    Закрити
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
